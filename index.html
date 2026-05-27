@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人摄影作品集展示网站，简约、国际化、扁平化风格。" />
+  <title>星约的晚风 | 摄影作品集</title>
+  <link rel="icon" type="image/png" href="./images/xydwf_2_1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+
+
+
+
+
+
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('xydwf-theme') || 'system';
+      var validThemes = ['light', 'dark', 'pink', 'blue', 'system'];
+
+      if (!validThemes.includes(savedTheme)) {
+        savedTheme = 'system';
+      }
+
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var resolvedTheme = savedTheme === 'system'
+        ? (prefersDark ? 'dark' : 'light')
+        : savedTheme;
+
+      document.documentElement.dataset.theme = resolvedTheme;
+      document.documentElement.dataset.themeMode = savedTheme;
+    } catch (error) {
+      document.documentElement.dataset.theme = 'light';
+      document.documentElement.dataset.themeMode = 'system';
+    }
+  })();
+</script>
+  <link rel="preload" as="image" href="./images/xydwf_2_2.png"> 
+  <link rel="stylesheet" href="style.css" />
+
+
+
+</head>
+
+ 
+  
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+          <span class="brand-mark">
+            <img 
+              id="brandSignature"
+              src="./images/xydwf_2_1.png" 
+              alt="xy"
+            >
+          </span>
+        <div>
+          <strong>星约的晚风</strong>
+          <small data-i18n="brandSub">摄影作品合集</small>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" data-i18n="navHome">首页</a>
+        <a href="#about" data-i18n="navAbout">关于</a>
+        <a href="#works" data-i18n="navWorks">作品</a>
+        <a href="#services" data-i18n="navServices">服务</a>
+        <a href="#contact" data-i18n="navContact">联系</a>
+      </nav>
+
+<div class="nav-actions">
+  <div class="theme-switcher">
+    <label for="themeSelect" class="theme-label" data-i18n="themeLabel">主题</label>
+<select id="themeSelect" class="theme-select" aria-label="Theme mode">
+  <option value="light" data-i18n="themeLight">浅色</option>
+  <option value="dark" data-i18n="themeDark">深色</option>
+  <option value="pink" data-i18n="themePink">粉色</option>
+  <option value="blue" data-i18n="themeBlue">蓝色</option>
+  <option value="system" data-i18n="themeSystem">系统</option>
+</select>
+  </div>
+
+  <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+    
+    
+    <span></span><span></span><span></span>
+  </button>
+</div>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow" data-i18n="eyebrow">个人摄影网站</span>
+          <h1 data-i18n="heroTitle">以不一样的视角，记录光影与情绪。</h1>
+          <p data-i18n="heroDesc">
+            这是一个属于星约的晚风的个人摄影作品集展示站点，包含人像、风光、街拍与商业摄影作品。欢迎您的到来
+          </p>
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary" data-i18n="viewWorks">查看作品</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="contactMe">联系我</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>100+</strong><span data-i18n="statProjects">精选作品</span></li>
+            <li><strong>5</strong><span data-i18n="statYears">年拍摄经验</span></li>
+            <li><strong>10</strong><span data-i18n="statCities">座城市灵感</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="floating-card card-large">
+            <div class="photo photo-a"></div>
+            <div class="card-info">
+              <span data-i18n="heroCard1Tag">城市影像</span>
+              <strong data-i18n="heroCard1Title">Urban Silence</strong>
+            </div>
+          </div>
+          <div class="floating-card card-small top">
+            <div class="photo photo-b"></div>
+          </div>
+          <div class="floating-card card-small bottom">
+            <div class="photo photo-c"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split-grid">
+        <div class="section-heading reveal">
+          <span class="eyebrow" data-i18n="aboutEyebrow">About</span>
+          <h2 data-i18n="aboutTitle">摄影不只是记录，更是讲述。</h2>
+        </div>
+        <div class="about-card reveal delay-1">
+          <p data-i18n="aboutText1">
+            我专注于通过自然光线、留白构图和克制的色彩表达，捕捉人物、空间与城市的细微情绪。
+          </p>
+          <p data-i18n="aboutText2">
+            我擅长在真实场景中快速观察光线、构图与人物状态，用克制的画面语言提炼情绪，让作品在自然、清爽的视觉中保留故事感。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="container" id="worksApp" v-cloak>
+      
+        <div class="section-top works-section-top">
+  <div>
+    <span class="eyebrow" data-i18n="worksEyebrow">Portfolio</span>
+    <h2 data-i18n="worksTitle">精选摄影作品</h2>
+  </div>
+  <p class="section-intro" data-i18n="worksIntro">
+    以下为部分示例图片
+  </p>
+</div>
+
+
+
+
+
+<div class="filter-bar">
+  <button
+    v-for="item in filters"
+    :key="item.value"
+    type="button"
+    class="filter-btn"
+    :class="{ active: currentFilter === item.value }"
+    @click="currentFilter = item.value"
+  >
+    {{ currentLang === 'zh' ? item.labelZh : item.labelEn }}
+  </button>
+</div>
+
+
+
+
+
+
+        <div class="gallery-grid">
+          <article
+            v-for="work in filteredWorks"
+            :key="work.id"
+            class="work-card reveal in-view"
+            :data-category="work.category"
+          >
+            <div
+              class="work-image"
+              :style="{ backgroundImage: `url(${work.image})` }"
+            ></div>
+            <div class="work-meta">
+              <span>{{ work.categoryLabel }}</span>
+              <h3>{{ currentLang === 'zh' ? work.titleZh : work.titleEn }}</h3>
+              <button
+                type="button"
+                class="text-link preview-btn"
+                @click="openModal(work)"
+              >
+                {{ currentLang === 'zh' ? '查看详情' : 'View Details' }}
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="modal" id="previewModal" :class="{ open: modalOpen }" :aria-hidden="modalOpen ? 'false' : 'true'">
+          <div class="modal-backdrop" @click="closeModal"></div>
+          <div class="modal-panel">
+            <button type="button" class="modal-close" aria-label="Close" @click="closeModal">×</button>
+            <div
+              class="modal-image"
+              :style="{ backgroundImage: activeWork.image ? `url(${activeWork.image})` : '' }"
+            ></div>
+            <div class="modal-content">
+              <span class="eyebrow">{{ currentLang === 'zh' ? '作品预览' : 'Preview' }}</span>
+              <h3>{{ currentLang === 'zh' ? activeWork.titleZh : activeWork.titleEn }}</h3>
+              <p>{{ currentLang === 'zh' ? activeWork.descZh : activeWork.descEn }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-top reveal">
+          <div>
+            <span class="eyebrow" data-i18n="servicesEyebrow">Services</span>
+            <h2 data-i18n="servicesTitle">可提供的拍摄服务</h2>
+          </div>
+        </div>
+
+        <div class="service-grid">
+          <div class="service-card reveal">
+            <h3 data-i18n="service1Title">人像拍摄</h3>
+            <p data-i18n="service1Desc">个人写真、情侣写真、职业形象照，风格干净自然。</p>
+          </div>
+          <div class="service-card reveal delay-1">
+            <h3 data-i18n="service2Title">旅行记录</h3>
+            <p data-i18n="service2Desc">城市漫游、旅拍跟拍、目的地内容拍摄。</p>
+          </div>
+          <div class="service-card reveal delay-2">
+            <h3 data-i18n="service3Title">商业视觉</h3>
+            <p data-i18n="service3Desc">品牌物料、产品视觉、社交媒体内容拍摄。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">Contact</span>
+          <h2 data-i18n="contactTitle">欢迎合作与约拍</h2>
+          <p data-i18n="contactDesc">你可以通过以下方式联系我，沟通档期、合作方向与拍摄需求。</p>
+
+          <div class="contact-card contact-info-card">
+            <div class="contact-item">
+              <span data-i18n="contactEmail">邮箱</span>
+              <a href="mailto:hello@example.com">xydwf0610@out.com</a>
+            </div>
+            <div class="contact-item">
+              <span data-i18n="contactPhone">电话(暂不对外开放)</span>
+              <a href="tel:+8613800000000">+86 12345678900</a>
+            </div>
+            <div class="contact-item">
+              <span data-i18n="contactSocial">社交平台</span>
+              <a href="#">WeChat / Xiaohongshu / Tik Tok</a>
+            </div>
+            <div class="contact-item">
+              <span data-i18n="contactAddress">所在城市</span>
+              <p data-i18n="contactCity">中国 · 可接受外地拍摄</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card contact-form-card reveal delay-1">
+          <div class="form-head">
+            <div>
+              <span class="eyebrow subtle" data-i18n="messageEyebrow">Message</span>
+              <h3 data-i18n="messageTitle">给我留言</h3>
+            </div>
+            <p data-i18n="messageDesc">填写后会发送到我的邮箱，我会尽快查看并回复。</p>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row two-col">
+              <div class="field-group">
+                <label for="firstName" data-i18n="labelFirstName">你的昵称 *</label>
+                <input id="firstName" type="text" name="firstname" data-i18n-placeholder="placeholderFirstName" placeholder="请输入你的昵称" maxlength="40" />
+                <small class="field-error" id="error-firstname"></small>
+              </div>
+
+              <div class="field-group">
+                <label for="lastName" data-i18n="labelLastName">你的姓名（选填）</label>
+                <input id="lastName" type="text" name="lastname" data-i18n-placeholder="placeholderLastName" placeholder="请输入你的姓名" maxlength="40" />
+                <small class="field-error" id="error-lastname"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="email" data-i18n="labelEmail">邮箱（选填）</label>
+                <input id="email" type="email" name="email" data-i18n-placeholder="placeholderEmail" placeholder="请输入你的邮箱" maxlength="80" />
+                <small class="field-error" id="error-email"></small>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="message" data-i18n="labelMessage">可以在这里留言 *</label>
+                <textarea id="message" name="message" rows="6" data-i18n-placeholder="placeholderMessage" placeholder="请输入你的留言" maxlength="1000"></textarea>
+                <div class="field-meta">
+                  <small class="field-error" id="error-message"></small>
+                  <small class="char-count"><span id="messageCount">0</span>/1000</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary submit-btn" id="submitBtn" data-i18n="submit">提交留言</button>
+              <p class="privacy-note" data-i18n="privacyNote">提交即表示你同意我通过你填写的联系方式回复你的留言。</p>
+            </div>
+
+            <div class="form-status" id="formStatus" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+ <footer class="site-footer">
+  <div class="container footer-wrap compact-footer">
+    <span class="filing-inline">
+      <img
+        src="https://gw.alicdn.com/tfs/TB1GxwdSXXXXXa.aXXXXXXXXXXX-65-70.gif"
+        alt="ICP备案图标"
+        class="filing-icon"
+      >
+      <a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank" rel="noopener noreferrer">
+        © 星约的晚风版权所有 粤ICP备2025502988号-1
+      </a>
+    </span>
+
+    <span class="divider">|</span>
+
+    <span class="filing-inline">
+      <img
+        src="https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png"
+        alt="公安备案图标"
+        class="filing-icon"
+      >
+      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=44011802001233" target="_blank" rel="noopener noreferrer">
+        粤公网安备44011802001233号
+      </a>
+    </span>
+  </div>
+</footer>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/vue@3/dist/vue.global.js"></script>
+<script src="script.js"></script>
+
+
+ <!-- <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="script.js"></script>-->
+</body>
+</html>
